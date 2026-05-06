@@ -1,0 +1,93 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .box { fill: #ffffff; stroke: #111111; stroke-width: 2; }
+      .dash { fill: none; stroke: #111111; stroke-width: 2; stroke-dasharray: 10 8; }
+      .text { font-family: Arial, Helvetica, sans-serif; font-size: 18px; fill: #111111; }
+      .title { font-family: Arial, Helvetica, sans-serif; font-size: 22px; font-weight: 700; fill: #111111; }
+      .label { font-family: Arial, Helvetica, sans-serif; font-size: 16px; fill: #111111; }
+      .arrow { stroke: #111111; stroke-width: 2; fill: none; marker-end: url(#arrowhead); }
+      .arrow-both { stroke: #111111; stroke-width: 2; fill: none; marker-start: url(#arrowhead); marker-end: url(#arrowhead); }
+    </style>
+    <marker id="arrowhead" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <polygon points="0 0, 10 4, 0 8" fill="#111111" />
+    </marker>
+  </defs>
+
+  <rect x="110" y="70" width="230" height="90" class="box"/>
+  <text x="225" y="123" text-anchor="middle" class="text">React Frontend</text>
+
+  <rect x="110" y="250" width="250" height="100" rx="8" class="box"/>
+  <text x="235" y="305" text-anchor="middle" class="text">Flask UI Backend</text>
+
+  <rect x="110" y="500" width="280" height="100" rx="8" class="box"/>
+  <text x="250" y="545" text-anchor="middle" class="text">Verifier /</text>
+  <text x="250" y="575" text-anchor="middle" class="text">Audit Controller</text>
+
+  <rect x="530" y="250" width="320" height="100" rx="8" class="box"/>
+  <text x="690" y="300" text-anchor="middle" class="text">CIAS-SIP</text>
+  <text x="690" y="330" text-anchor="middle" class="text">Processing Engine</text>
+
+  <rect x="530" y="500" width="260" height="100" rx="8" class="box"/>
+  <text x="660" y="558" text-anchor="middle" class="text">Flask CSP Server</text>
+
+  <path class="box" d="M1240,175
+    C1210,140 1148,144 1127,186
+    C1074,176 1032,212 1038,260
+    C985,273 986,343 1049,350
+    L1284,350
+    C1348,350 1372,290 1341,250
+    C1364,205 1318,162 1240,175 Z"/>
+  <text x="1188" y="250" text-anchor="middle" class="text">AWS S3</text>
+  <text x="1188" y="280" text-anchor="middle" class="text">Cloud Storage</text>
+
+  <rect x="900" y="430" width="560" height="300" class="dash"/>
+  <text x="930" y="470" class="title">BLOCKCHAIN</text>
+
+  <rect x="1080" y="500" width="240" height="70" rx="8" class="box"/>
+  <text x="1200" y="543" text-anchor="middle" class="text">Web3.py Interface</text>
+
+  <rect x="1110" y="605" width="180" height="60" rx="8" class="box"/>
+  <text x="1200" y="643" text-anchor="middle" class="text">Smart Contract</text>
+
+  <rect x="1125" y="695" width="150" height="60" rx="8" class="box"/>
+  <text x="1200" y="733" text-anchor="middle" class="text">Ledger</text>
+
+  <rect x="1110" y="790" width="190" height="95" rx="8" class="box"/>
+  <text x="1205" y="830" text-anchor="middle" class="text">GANACHE</text>
+  <text x="1205" y="860" text-anchor="middle" class="text">Local Ethereum</text>
+  <text x="1205" y="890" text-anchor="middle" class="text">Node</text>
+
+  <line x1="235" y1="160" x2="235" y2="250" class="arrow-both"/>
+  <text x="360" y="235" class="label">Upload / Audit / Dynamic Requests</text>
+
+  <line x1="360" y1="300" x2="530" y2="300" class="arrow"/>
+  <text x="430" y="280" class="label">File Processing</text>
+
+  <line x1="850" y1="300" x2="1038" y2="300" class="arrow"/>
+  <text x="875" y="220" class="label">Protected Bundle Upload</text>
+
+  <line x1="235" y1="350" x2="235" y2="500" class="arrow"/>
+  <text x="265" y="430" class="label">Audit Trigger</text>
+
+  <line x1="390" y1="550" x2="530" y2="550" class="arrow"/>
+  <text x="425" y="530" class="label">Audit Challenge</text>
+
+  <line x1="790" y1="520" x2="1105" y2="330" class="arrow"/>
+  <text x="810" y="455" class="label">Fetch Stored Bundle</text>
+
+  <line x1="530" y1="580" x2="390" y2="580" class="arrow"/>
+  <text x="410" y="610" class="label">Audit Proof</text>
+
+  <line x1="390" y1="520" x2="1080" y2="520" class="arrow"/>
+  <text x="845" y="500" class="label">Proof Digest + PASS/FAIL</text>
+
+  <line x1="1200" y1="570" x2="1200" y2="605" class="arrow"/>
+  <text x="1240" y="595" class="label">Submit Audit Record</text>
+
+  <line x1="1200" y1="665" x2="1200" y2="695" class="arrow"/>
+  <text x="1260" y="690" class="label">Store Immutable Record</text>
+
+  <line x1="1205" y1="755" x2="1205" y2="790" class="arrow-both"/>
+  <text x="1245" y="780" class="label">Blockchain Transactions</text>
+</svg>

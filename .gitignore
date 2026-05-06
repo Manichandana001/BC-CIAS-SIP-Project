@@ -13,3 +13,25 @@ node_modules/
 
 # OS
 .DS_Store
+
+# Runtime state
+*.db
+users.json
+token_store.json
+token_denylist.json
+audit_history.json
+audit_manifest.json
+dynamic_history.json
+system_metrics.json
+auditor_permissions.json
+used_audit_tags.json
+
+# Generated crypto and upload artifacts
+crypto_state/
+cloud_server/storage/
+data_owner/owner_manifest.json
+data_owner/sample.txt
+data_owner/sanitized_sample.txt
+data_owner/sanitized_sample.ciassip.json
+data_owner/sanitized_*.txt
+data_owner/sanitized_*.ciassip.json

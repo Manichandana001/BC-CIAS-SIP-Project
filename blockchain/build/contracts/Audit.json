@@ -7972,10 +7972,16 @@
       "links": {},
       "address": "0x224abDCc153d4c5E733fA779c81770747E824E6C",
       "transactionHash": "0x19c61c2543abe5a4b38ca5b4fbc2b579dff05be68471f20d430e6f69e522abe7"
+    },
+    "1774939310352": {
+      "events": {},
+      "links": {},
+      "address": "0x00Df4b9Be8737987Ad1aEb3CD13975DF82c34F2E",
+      "transactionHash": "0x3bb24265464b023b6499c0fb14388e318ea36fd3067ee7b581b6074ac9c1e208"
     }
   },
   "schemaVersion": "3.4.16",
-  "updatedAt": "2026-01-12T07:40:40.618Z",
+  "updatedAt": "2026-03-31T06:44:30.374Z",
   "networkType": "ethereum",
   "devdoc": {
     "kind": "dev",
